@@ -7,10 +7,10 @@ we have currently 91 matches.
 +++ /home/ic17b096/.tmp/to-be-tested-find-stderr.KMOBxW09s7	2018-04-02 20:18:47.258969149 +0200
 @@ -0,0 +1 @@
 **+myFind: "karl" is not the name of a known user.**
-Successful Tests: 91
+Successful Tests: 215
 Failed     Tests: 0
-Total      Tests: 92 / 91
-it should not print out this error because karl is a valid user.
+Total      Tests: 216 / 215
+on the last test we ran in an endless loop.
 
 # **TODO:**
 * implement -type -ls format
