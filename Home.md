@@ -1,12 +1,13 @@
 # Status:
 /usr/local/bin/test-find.sh -t ./myFind
-we have currently 91 matches.
+we have currently 215 matches.
 ## _failed testcase is:_
-/usr/local/bin/test-find.sh: Test failed: The error line count for "/var/tmp/test-find/simple/so-nicht -user karl" are not equivalent - 0 vs 1.
---- /home/ic17b096/.tmp/known-correct-find-stderr.PcjSJpc8ad	2018-04-02 20:18:47.237969144 +0200
-+++ /home/ic17b096/.tmp/to-be-tested-find-stderr.KMOBxW09s7	2018-04-02 20:18:47.258969149 +0200
-@@ -0,0 +1 @@
-**+myFind: "karl" is not the name of a known user.**
+/usr/local/bin/test-find.sh: Test successful: The output for "/var/tmp/test-find/simple/%n -user 150 " is similar.
+/usr/local/bin/test-find.sh: Test successful: The output for "/var/tmp/test-find/simple/plain-file -user 150 " is similar.
+ç^C/usr/local/bin/test-find.sh: Terminated by signal - cleaning up ...
+Successful Tests: 215
+Failed     Tests: 0
+Total      Tests: 216 / 215
 Successful Tests: 215
 Failed     Tests: 0
 Total      Tests: 216 / 215
